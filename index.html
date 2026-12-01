@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gurusamy - Portfolio</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial; }
+body { background:#0f0f0f; color:white; }
+nav { display:flex; justify-content:space-between; padding:20px; background:#1a1a1a; position:sticky; top:0; }
+nav a { color:white; text-decoration:none; margin:0 10px; }
+.hero { text-align:center; padding:80px 20px; }
+.hero h1 { font-size:42px; color:#ff3b3b; }
+.btn { background:#ff3b3b; color:white; padding:12px 25px; border:none; border-radius:25px; }
+.section { padding:50px 20px; max-width:900px; margin:auto; }
+.cards { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.card { background:#1a1a1a; padding:20px; border-radius:15px; width:250px; }
+input, textarea { width:100%; padding:12px; margin:10px 0; border-radius:10px; border:none; }
+</style>
+</head>
+<body>
+<nav><b>GURUSAMY</b><div><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<div class="hero" id="home"><h1>Hi, I'm Gurusamy</h1><p>Full Stack Developer | Coimbatore</p><button class="btn" onclick="alert('Thanks for visiting!')">Hire Me</button></div>
+<div class="section" id="about"><h2>About Me</h2><br><p>I am learning Full Stack Development. I love building responsive and modern websites using HTML, CSS and JavaScript.</p></div>
+<div class="section" id="projects"><h2>My Projects</h2><br><div class="cards"><div class="card"><h3>Portfolio Website</h3><p>Responsive personal portfolio.</p></div><div class="card"><h3>Todo App</h3><p>Task manager using JS.</p></div><div class="card"><h3>E-Commerce UI</h3><p>Modern shopping UI.</p></div></div></div>
+<div class="section" id="contact"><h2>Contact Me</h2><input placeholder="Your Name"><input placeholder="Your Email"><textarea placeholder="Your Message"></textarea><button class="btn" onclick="alert('Message Sent!')">Send</button></div>
+</body>
+</html>
